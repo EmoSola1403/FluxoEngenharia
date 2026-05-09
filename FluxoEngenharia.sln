@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluxoEngenharia", "FluxoEngenharia.csproj", "{35CC0E91-1F21-428F-D628-D8BDF91EECA5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35CC0E91-1F21-428F-D628-D8BDF91EECA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35CC0E91-1F21-428F-D628-D8BDF91EECA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35CC0E91-1F21-428F-D628-D8BDF91EECA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35CC0E91-1F21-428F-D628-D8BDF91EECA5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {706F6225-32F9-450C-A4FE-84D44BDEF695}
+	EndGlobalSection
+EndGlobal
